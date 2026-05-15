@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Raitha-Varta</string>
+    <string name="home_subtitle">Daily one-minute crop advisories in Kannada</string>
+    <string name="ask_expert">Ask Expert: Send leaf photo</string>
+    <string name="card_counter">%1$d / %2$d</string>
+    <string name="no_tips">No tips</string>
+    <string name="urgent">Today</string>
+    <string name="crop_image">Crop advisory image</string>
+    <string name="success_story">Success story: %1$s</string>
+    <string name="expert_title">Expert Ask</string>
+    <string name="expert_initial_status">Take a clear photo of the affected leaf in daylight. This prototype simulates sending it to the nearest Krishi Vigyana Kendra expert.</string>
+    <string name="expert_sent_status">Photo sent successfully. A local expert will reply with a simple treatment step and safety advice.</string>
+    <string name="send_leaf_photo">Simulate sending photo</string>
+    <string name="back_to_tips">Back to daily tips</string>
+</resources>

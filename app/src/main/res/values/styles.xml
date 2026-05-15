@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.RaithaVarta" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/field_background</item>
+        <item name="android:navigationBarColor">@color/field_background</item>
+        <item name="colorPrimary">@color/action_green</item>
+        <item name="colorPrimaryVariant">@color/ink</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+</resources>

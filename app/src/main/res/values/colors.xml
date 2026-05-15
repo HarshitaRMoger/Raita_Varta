@@ -1,0 +1,13 @@
+<resources>
+    <color name="field_background">#F5F8EF</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="ink">#172018</color>
+    <color name="ink_muted">#455347</color>
+    <color name="action_green">#126C35</color>
+    <color name="urgent_red">#B42318</color>
+    <color name="note_yellow">#FFF4C2</color>
+    <color name="crop_paddy">#9DBB45</color>
+    <color name="crop_areca">#9C5B2E</color>
+    <color name="crop_coconut">#27746B</color>
+    <color name="crop_tomato">#D3422F</color>
+</resources>

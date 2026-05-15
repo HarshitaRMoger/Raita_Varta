@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F5F8EF"/>
+  <rect x="24" y="44" width="342" height="736" rx="8" fill="#FFFFFF" stroke="#223326" stroke-width="2"/>
+  <rect x="42" y="62" width="306" height="210" rx="8" fill="#D3422F"/>
+  <circle cx="190" cy="150" r="56" fill="#FFF4C2" opacity=".9"/>
+  <text x="42" y="312" font-family="Arial" font-size="16" font-weight="700" fill="#455347">Tomato • Kolar</text>
+  <rect x="284" y="290" width="54" height="28" rx="6" fill="#B42318"/>
+  <text x="296" y="309" font-family="Arial" font-size="13" font-weight="700" fill="#FFFFFF">Today</text>
+  <text x="42" y="362" font-family="Arial" font-size="24" font-weight="700" fill="#172018">ಟೊಮೇಟೊದಲ್ಲಿ ಹಳದಿ ಬಲೆ</text>
+  <text x="42" y="414" font-family="Arial" font-size="19" fill="#172018">ಪ್ರತಿ ಎಕರೆಗೆ 8 ರಿಂದ 10 ಬಲೆ ಹಾಕಿ.</text>
+  <text x="42" y="446" font-family="Arial" font-size="19" fill="#172018">ಎಲೆ ಕೆಳಭಾಗ ಪರಿಶೀಲಿಸಿ.</text>
+  <rect x="42" y="482" width="306" height="86" rx="6" fill="#FFF4C2" stroke="#6F5F00"/>
+  <text x="58" y="516" font-family="Arial" font-size="15" fill="#172018">Sticky traps support safer pest</text>
+  <text x="58" y="540" font-family="Arial" font-size="15" fill="#172018">monitoring in vegetable plots.</text>
+  <text x="42" y="624" font-family="Arial" font-size="18" font-weight="700" fill="#126C35">Success story: Kolar farmer</text>
+  <text x="42" y="660" font-family="Arial" font-size="17" fill="#172018">Pest pressure reduced after using</text>
+  <text x="42" y="686" font-family="Arial" font-size="17" fill="#172018">the recommended monitoring step.</text>
+</svg>

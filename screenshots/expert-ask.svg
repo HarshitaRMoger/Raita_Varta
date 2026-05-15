@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#F5F8EF"/>
+  <text x="24" y="64" font-family="Arial" font-size="28" font-weight="700" fill="#172018">Expert Ask</text>
+  <rect x="24" y="104" width="342" height="220" rx="8" fill="#FFFFFF" stroke="#223326" stroke-width="2"/>
+  <text x="44" y="150" font-family="Arial" font-size="19" fill="#172018">Take a clear photo of the</text>
+  <text x="44" y="184" font-family="Arial" font-size="19" fill="#172018">affected leaf in daylight.</text>
+  <text x="44" y="236" font-family="Arial" font-size="19" fill="#172018">This prototype simulates</text>
+  <text x="44" y="270" font-family="Arial" font-size="19" fill="#172018">sending it to KVK experts.</text>
+  <rect x="24" y="350" width="342" height="58" rx="8" fill="#126C35"/>
+  <text x="98" y="386" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">Simulate sending photo</text>
+  <rect x="24" y="426" width="342" height="58" rx="8" fill="#172018"/>
+  <text x="138" y="462" font-family="Arial" font-size="18" font-weight="700" fill="#FFFFFF">Back to tips</text>
+</svg>
